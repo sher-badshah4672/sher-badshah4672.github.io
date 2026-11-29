@@ -98,29 +98,14 @@ footer { color: var(--muted); font-size: .9rem; text-align: center; padding: 16p
   .column { width: 100% !important; padding: 0; }
   .column:first-child { margin-bottom: 1.5rem; }
   .column img { max-width: 200px; }
-  .scholar { max-width: 260px; }
   dl.cv { grid-template-columns: 1fr; gap: 0; }
   dl.cv dd { margin-bottom: 8px; }
 }
 
-/* Google Scholar citation summary (sits under the photo, same width) */
-.scholar { width: 100%; max-width: 230px; margin-top: 16px; }
-.scholar .tiles { display: flex; justify-content: space-between; padding: 8px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); margin-bottom: 10px; }
-.scholar .tiles div { display: flex; flex-direction: column; align-items: center; flex: 1; }
-.scholar .tiles div + div { border-left: 1px solid var(--rule); }
-.scholar .num { font-size: 1.3rem; line-height: 1.2; color: var(--ink); }
-.scholar .lbl { font-size: .72rem; color: var(--muted); }
-.scholar svg { width: 100%; height: auto; display: block; overflow: visible; }
-.scholar .bar { fill: #adb5bd; }
-.scholar .bar:hover { fill: #6c757d; }
-.scholar .axis { stroke: var(--rule); stroke-width: 1; }
-.scholar .val, .scholar .yr { font-family: 'Lora', serif; font-size: 10.5px; text-anchor: middle; fill: var(--muted); }
-.scholar-note { font-size: .75rem; color: var(--muted); margin: 8px 0 0 !important; text-align: center; }
 
-/* Right profile column: links sit on the same bottom line as the citation note */
+/* Right profile column: links pinned to the bottom */
 .columns .column:last-child { display: flex; flex-direction: column; }
 .columns .column:last-child .links { margin-top: auto; margin-bottom: 0; padding-top: 14px; }
-.columns .column:first-child .scholar-note { line-height: 1.5; }
 
 .columns .column:last-child .interests { margin: 0; padding-left: 1.2rem; }
 .interests li { margin: 0; }
