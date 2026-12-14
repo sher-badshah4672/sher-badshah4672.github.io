@@ -74,8 +74,8 @@ ul.news li { margin-bottom: 4px; }
 
 ul.pubs { padding-left: 2rem; }
 ul.pubs li { margin-bottom: 10px; }
-.pubs .me { font-weight: 700; }
-.pubs .venue { font-style: italic; }
+.me { font-weight: 700; }
+.venue { font-style: italic; }
 
 dl.cv { display: grid; grid-template-columns: 170px 1fr; gap: 6px 16px; margin: 0; }
 dl.cv dt { color: var(--muted); }
